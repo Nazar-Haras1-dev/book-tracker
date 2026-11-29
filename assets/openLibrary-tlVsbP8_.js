@@ -1,0 +1,1 @@
+function e(e){return e}var t=`https://openlibrary.org`,n=`https://covers.openlibrary.org`;function r(e){return e.split(`/`).pop()??e}function i(e,t=`M`){return e&&e>0?`${n}/b/id/${e}-${t}.jpg`:null}function a(e){return e&&e>0?`${n}/a/id/${e}-M.jpg`:null}function o(e){return e?typeof e==`string`?e:e.value:null}export{o as a,r as i,a as n,e as o,i as r,t};

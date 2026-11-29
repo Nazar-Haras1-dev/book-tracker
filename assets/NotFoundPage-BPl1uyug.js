@@ -1,0 +1,1 @@
+import{E as e,K as t,d as n,s as r}from"./index-BfvNf68V.js";import{t as i}from"./useDocumentTitle-C9fN8Dkb.js";var a=t();function o(){return i(`Сторінку не знайдено`),(0,a.jsx)(r,{title:`404 — сторінку не знайдено`,description:`Перевірте адресу або поверніться до каталогу.`,action:(0,a.jsx)(e,{to:`/`,className:n.primary,children:`До каталогу`})})}export{o as default};

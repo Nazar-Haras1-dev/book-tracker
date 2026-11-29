@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Book Tracker — каталог книг та власна бібліотека читача" />
+    <link rel="icon" type="image/svg+xml" href="/book-tracker/favicon.svg" />
+    <title>Book Tracker</title>
+    <script>
+      try {
+        var saved = JSON.parse(localStorage.getItem('book-tracker:preferences'));
+        if (saved && saved.state.theme === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/book-tracker/assets/index-BfvNf68V.js"></script>
+    <link rel="stylesheet" crossorigin href="/book-tracker/assets/index-Dh6I7jdO.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+import{J as e,Y as t}from"./index-BfvNf68V.js";var n=t(e(),1);function r(e){(0,n.useEffect)(()=>{document.title=`${e} — Book Tracker`},[e])}export{r as t};
