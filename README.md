@@ -4,7 +4,7 @@ SPA для пошуку книг і ведення власної бібліот
 
 **Предметна область:** книги (варіант 3). **Джерело даних:** [Open Library API](https://openlibrary.org/developers/api) 
 
-**Deployed version:** 
+**Deployed version:** https://Nazar-Haras1-dev.github.io/book-tracker/
 ## Запуск
 
 Потрібен Node.js 22.22.2 або новіший (`.nvmrc`).
@@ -15,7 +15,6 @@ npm run dev
 npm run check     
 npm run preview   
 ```
-
 ## Стек
 
 React 19, TypeScript, React Router 8, TanStack Query 5, Zustand 5, React Hook Form + Zod, Tailwind CSS 4, Vite, Vitest + Testing Library.
